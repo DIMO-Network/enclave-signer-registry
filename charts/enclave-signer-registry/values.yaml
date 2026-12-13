@@ -70,7 +70,7 @@ app:
   image:
     repository: dimozone/enclave-signer-registry
     pullPolicy: IfNotPresent
-    tag: 747e31e
+    tag: ce48363
   securityContext:
     allowPrivilegeEscalation: false
     capabilities:
@@ -115,6 +115,7 @@ ingress:
     nginx.ingress.kubernetes.io/ssl-passthrough: 'false'
     nginx.ingress.kubernetes.io/proxy-read-timeout: 360s
     nginx.ingress.kubernetes.io/proxy-send-timeout: 360s
+    nginx.ingress.kubernetes.io/limit-rps: '50'
     external-dns.alpha.kubernetes.io/hostname: enclave-signer-registry.dev.dimo.zone
   hosts:
     - host: enclave-signer-registry.dev.dimo.zone
