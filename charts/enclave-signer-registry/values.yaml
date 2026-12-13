@@ -69,7 +69,7 @@ app:
   image:
     repository: dimozone/enclave-signer-registry
     pullPolicy: IfNotPresent
-    tag: 2091b63
+    tag: e234b33
   securityContext:
     allowPrivilegeEscalation: false
     capabilities:
